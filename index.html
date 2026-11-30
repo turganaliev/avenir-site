@@ -91,6 +91,7 @@
   header.open .mnav{display:flex;flex-direction:column;gap:2px;padding:6px 20px 20px;border-top:1px solid var(--line)}
   .mnav a:not(.btn){text-decoration:none;color:var(--forest);font-weight:500;font-size:18px;padding:13px 0;border-bottom:1px solid var(--line)}
   .mnav .btn{margin-top:14px;justify-content:center}
+  .mnav .btn + .btn{margin-top:8px}
 
   /* shared */
   .sec{padding:90px 0}
@@ -164,6 +165,8 @@
   .cta-box h3{font-family:Unbounded;font-size:24px;line-height:1.2;margin-bottom:12px}
   .cta-box p{color:rgba(255,255,255,.75);margin-bottom:22px}
   .cta-box .btn.solid{background:var(--sun);color:var(--forest)} .cta-box .btn.solid:hover{background:#ffd06a}
+  .cta-btns{display:flex;flex-wrap:wrap;gap:10px}
+  .cta-box .btn.outline{border:1px solid rgba(255,255,255,.4);color:#fff} .cta-box .btn.outline:hover{background:rgba(255,255,255,.1)}
 
   footer{background:#0a2c21;color:rgba(255,255,255,.7);padding:56px 0 28px;font-size:15px}
   footer a{color:#fff;text-decoration:none} footer a:hover{text-decoration:underline}
@@ -214,6 +217,7 @@
     .line-item{flex-direction:column;align-items:flex-start;gap:2px;padding:14px 18px}
     .line-item small{text-align:left}
     .cta-box{padding:24px}
+    .cta-btns .btn{flex:1 1 100%;justify-content:center}
     .gallery{grid-auto-rows:130px;gap:8px}
     .gallery .ph{border-radius:14px}
     .hero-inner{padding-top:100px;padding-bottom:60px}
@@ -259,6 +263,7 @@
     <a href="#license"><span data-lang="en">License</span><span data-lang="ru">Лицензия</span><span data-lang="ky">Лицензия</span></a>
     <a href="#contact"><span data-lang="en">Contacts</span><span data-lang="ru">Контакты</span><span data-lang="ky">Байланыш</span></a>
     <a class="btn sun" href="tel:+996506783805"><span data-lang="en">Call admissions</span><span data-lang="ru">Позвонить в приёмную</span><span data-lang="ky">Кабыл алуу бөлүмүнө чалуу</span></a>
+    <a class="btn soft" href="mailto:office@avenir.edu.kg?subject=Question%20about%20admission%20%2F%20%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8"><span data-lang="en">Email us</span><span data-lang="ru">Написать нам</span><span data-lang="ky">Бизге жазуу</span></a>
   </nav>
 </header>
 
@@ -425,8 +430,9 @@
         </div>
         <div class="cta-box">
           <h3><span data-lang="en">Enrollment for 2027 is open</span><span data-lang="ru">Набор на 2027 год открыт</span><span data-lang="ky">2027-жылга кабыл алуу ачык</span></h3>
-          <p><span data-lang="en">Call admissions to ask about places, tuition and a school visit.</span><span data-lang="ru">Позвоните в приёмную — расскажем о свободных местах, стоимости и экскурсии по школе.</span><span data-lang="ky">Кабыл алуу бөлүмүнө чалыңыз — бош орундар, окуу акысы жана мектепке экскурсия тууралуу айтып беребиз.</span></p>
-          <a class="btn solid" href="tel:+996506783805"><span data-lang="en">Call +996 506 78 38 05</span><span data-lang="ru">Позвонить +996 506 78 38 05</span><span data-lang="ky">Чалуу: +996 506 78 38 05</span></a>
+          <p><span data-lang="en">Call or email us to ask about places, tuition and a school visit.</span><span data-lang="ru">Позвоните или напишите нам — расскажем о свободных местах, стоимости и экскурсии по школе.</span><span data-lang="ky">Чалыңыз же жазыңыз — бош орундар, окуу акысы жана мектепке экскурсия тууралуу айтып беребиз.</span></p>
+          <div class="cta-btns"><a class="btn solid" href="tel:+996506783805"><span data-lang="en">Call +996 506 78 38 05</span><span data-lang="ru">Позвонить +996 506 78 38 05</span><span data-lang="ky">Чалуу: +996 506 78 38 05</span></a>
+          <a class="btn outline" href="mailto:office@avenir.edu.kg?subject=Question%20about%20admission%20%2F%20%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8"><span data-lang="en">Email us</span><span data-lang="ru">Написать нам</span><span data-lang="ky">Бизге жазуу</span></a></div>
         </div>
       </div>
     </div>
