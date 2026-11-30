@@ -165,15 +165,24 @@
   .cta-box p{color:rgba(255,255,255,.75);margin-bottom:22px}
   .cta-box .btn.solid{background:var(--sun);color:var(--forest)} .cta-box .btn.solid:hover{background:#ffd06a}
 
-  footer{background:#0a2c21;color:rgba(255,255,255,.65);padding:34px 0;font-size:14px}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  footer a{color:#fff;text-decoration:none}
+  footer{background:#0a2c21;color:rgba(255,255,255,.7);padding:56px 0 28px;font-size:15px}
+  footer a{color:#fff;text-decoration:none} footer a:hover{text-decoration:underline}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+  .fcol p{margin-bottom:14px;line-height:1.6}
+  .fcol h4{color:#fff;font-size:15px;font-weight:600;margin-bottom:14px}
+  .fcol b{color:#fff;font-weight:600}
+  .fname{display:flex;align-items:center;gap:12px;color:#fff;font-size:17px;margin-bottom:14px}
+  .fname img{border-radius:10px}
+  .fname strong{font-family:Unbounded;font-weight:700}
+  .fcol .small{font-size:13px;color:rgba(255,255,255,.55)}
+  .fbottom{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:rgba(255,255,255,.5)}
 
   /* language switching (lang spans are always inline) */
   span[data-lang]{display:none}
   html[lang=en] span[data-lang=en], html[lang=ru] span[data-lang=ru], html[lang=ky] span[data-lang=ky]{display:inline}
 
   @media (max-width:900px){
+    .fgrid{grid-template-columns:1fr 1fr;gap:28px} .fbrand{grid-column:1/-1}
     nav.menu{display:none}
     .hero-grid,.camp-grid,.contact-grid{grid-template-columns:1fr}
     .edu,.edu2,.life-grid{grid-template-columns:1fr}
@@ -210,7 +219,7 @@
     .hero-inner{padding-top:100px;padding-bottom:60px}
     .strip{margin-top:44px;gap:10px 22px;font-size:12px}
     .actions .btn{flex:1 1 100%;justify-content:center}
-    footer .wrap{flex-direction:column}
+    .fgrid{grid-template-columns:1fr;gap:8px}
   }
 </style>
 </head>
@@ -425,10 +434,24 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© 2026 ОсОО «Международная школа «Авенир»</span>
-    <span><a href="https://www.instagram.com/avenir_international_school">Instagram · Kok-Jar</a> &nbsp; <a href="https://www.instagram.com/avenir2_international_school">Instagram · Vostok-5</a></span>
+  <div class="wrap fgrid">
+    <div class="fcol fbrand">
+      <div class="fname"><img src="logo.png" alt="" width="40" height="40"><span><strong>Avenir</strong> International School</span></div>
+      <p><span data-lang="en">Licensed private K-12 school, grades 1–12, Bishkek, Kyrgyz Republic.</span><span data-lang="ru">Лицензированная частная школа, 1–12 классы, Бишкек, Кыргызская Республика.</span><span data-lang="ky">Лицензиясы бар жеке мектеп, 1–12-класстар, Бишкек, Кыргыз Республикасы.</span></p>
+      <p class="small">ОсОО «Международная школа «Авенир»<br><span data-lang="en">License</span><span data-lang="ru">Лицензия</span><span data-lang="ky">Лицензия</span> № LM-2025-0002 · 02.09.2025<br><span data-lang="en">Ministry of Education of the Kyrgyz Republic</span><span data-lang="ru">Министерство просвещения КР</span><span data-lang="ky">КР Агартуу министрлиги</span></p>
+    </div>
+    <div class="fcol">
+      <h4><span data-lang="en">Campuses</span><span data-lang="ru">Филиалы</span><span data-lang="ky">Филиалдар</span></h4>
+      <p><b><span data-lang="en">Kok-Jar</span><span data-lang="ru">Кок-Жар</span><span data-lang="ky">Көк-Жар</span></b><br><span data-lang="en">15 Nurmanbetova St.</span><span data-lang="ru">ул. Нурманбетова 15</span><span data-lang="ky">Нурманбетов көч., 15</span></p>
+      <p><b><span data-lang="en">Vostok-5</span><span data-lang="ru">Восток-5</span><span data-lang="ky">Восток-5</span></b><br><span data-lang="en">60 Atay Ogonbaev St.</span><span data-lang="ru">ул. Атая Огонбаева 60</span><span data-lang="ky">Атай Огонбаев көч., 60</span></p>
+    </div>
+    <div class="fcol">
+      <h4><span data-lang="en">Contacts</span><span data-lang="ru">Контакты</span><span data-lang="ky">Байланыш</span></h4>
+      <p><a href="tel:+996506783805">+996 506 78 38 05</a><br><a href="tel:+996503700800">+996 503 700 800</a><br><a href="mailto:office@avenir.edu.kg">office@avenir.edu.kg</a></p>
+      <p><a href="https://www.instagram.com/avenir_international_school">Instagram · <span data-lang="en">Kok-Jar</span><span data-lang="ru">Кок-Жар</span><span data-lang="ky">Көк-Жар</span></a><br><a href="https://www.instagram.com/avenir2_international_school">Instagram · <span data-lang="en">Vostok-5</span><span data-lang="ru">Восток-5</span><span data-lang="ky">Восток-5</span></a></p>
+    </div>
   </div>
+  <div class="wrap fbottom">© 2026 ОсОО «Международная школа «Авенир» · avenir.edu.kg</div>
 </footer>
 
 <script>
